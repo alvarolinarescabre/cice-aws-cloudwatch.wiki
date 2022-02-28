@@ -206,3 +206,9 @@ $ sudo tail -f /opt/aws/amazon-cloudwatch-agent/logs/amazon-cloudwatch-agent.log
 
 ## Para finalizar:
 - Eliminar la instancia y el role.
+
+
+### Enlaces de interes:
+- [https://docs.aws.amazon.com/es_es/AmazonCloudWatch/latest/monitoring/CloudWatch-Agent-Configuration-File-Details.html] https://docs.aws.amazon.com/es_es/AmazonCloudWatch/latest/monitoring/CloudWatch-Agent-Configuration-File-Details.html)
+- [https://aws.amazon.com/premiumsupport/knowledge-center/cloudwatch-push-metrics-unified-agent/](https://aws.amazon.com/premiumsupport/knowledge-center/cloudwatch-push-metrics-unified-agent/)
+- [https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-roles-for-amazon-ec2.html#attach-iam-role](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-roles-for-amazon-ec2.html#attach-iam-role)
